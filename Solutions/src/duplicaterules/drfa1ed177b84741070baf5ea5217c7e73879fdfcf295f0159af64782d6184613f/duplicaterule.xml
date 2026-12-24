@@ -1,0 +1,16 @@
+<duplicaterule uniquename="drfa1ed177b84741070baf5ea5217c7e73879fdfcf295f0159af64782d6184613f">
+  <baseentityname>ya_card</baseentityname>
+  <description>メールアドレスが同じ名刺を重複とみなします</description>
+  <excludeinactiverecords>1</excludeinactiverecords>
+  <iscasesensitive>0</iscasesensitive>
+  <iscustomizable>1</iscustomizable>
+  <matchingentityname>ya_card</matchingentityname>
+  <name>同じメールアドレスの名刺</name>
+  <duplicateruleconditions>
+    <duplicaterulecondition baseattributename="ya_email" matchingattributename="ya_email" operatorcode="1" uniquerulename="drfa1ed177b84741070baf5ea5217c7e73879fdfcf295f0159af64782d6184613f">
+      <ignoreblankvalues>1</ignoreblankvalues>
+      <iscustomizable>1</iscustomizable>
+      <operatorparam>320</operatorparam>
+    </duplicaterulecondition>
+  </duplicateruleconditions>
+</duplicaterule>

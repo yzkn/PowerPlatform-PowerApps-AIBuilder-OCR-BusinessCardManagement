@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Role id="{9e7900ce-ff68-519c-a7c8-94018910ae9c}" name="名刺管理 利用者 (自分の名刺)" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendToya_Card" level="Basic" />
+    <RolePrivilege name="prvAppendya_Card" level="Basic" />
+    <RolePrivilege name="prvAssignya_Card" level="Basic" />
+    <RolePrivilege name="prvCreateya_Card" level="Basic" />
+    <RolePrivilege name="prvDeleteya_Card" level="Basic" />
+    <RolePrivilege name="prvReadya_Card" level="Basic" />
+    <RolePrivilege name="prvShareya_Card" level="Basic" />
+    <RolePrivilege name="prvWriteya_Card" level="Basic" />
+  </RolePrivileges>
+</Role>

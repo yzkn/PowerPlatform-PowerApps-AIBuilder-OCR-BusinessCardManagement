@@ -1,0 +1,19 @@
+<duplicaterule uniquename="dra4900da074fe6ab90facce07bd547a4350d2244782371f57a9ef2672fa35c66d">
+  <baseentityname>ya_card</baseentityname>
+  <description>氏名と会社名の両方が同じ名刺を重複とみなします</description>
+  <excludeinactiverecords>1</excludeinactiverecords>
+  <iscasesensitive>0</iscasesensitive>
+  <iscustomizable>1</iscustomizable>
+  <matchingentityname>ya_card</matchingentityname>
+  <name>同じ氏名と会社名の名刺</name>
+  <duplicateruleconditions>
+    <duplicaterulecondition baseattributename="ya_companyname" matchingattributename="ya_companyname" operatorcode="0" uniquerulename="dra4900da074fe6ab90facce07bd547a4350d2244782371f57a9ef2672fa35c66d">
+      <ignoreblankvalues>1</ignoreblankvalues>
+      <iscustomizable>1</iscustomizable>
+    </duplicaterulecondition>
+    <duplicaterulecondition baseattributename="ya_fullname" matchingattributename="ya_fullname" operatorcode="0" uniquerulename="dra4900da074fe6ab90facce07bd547a4350d2244782371f57a9ef2672fa35c66d">
+      <ignoreblankvalues>1</ignoreblankvalues>
+      <iscustomizable>1</iscustomizable>
+    </duplicaterulecondition>
+  </duplicateruleconditions>
+</duplicaterule>
