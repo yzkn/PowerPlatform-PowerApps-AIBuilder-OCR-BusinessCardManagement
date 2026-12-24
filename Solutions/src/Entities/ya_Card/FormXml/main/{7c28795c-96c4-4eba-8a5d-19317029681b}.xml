@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{7c28795c-96c4-4eba-8a5d-19317029681b}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{a0603b5d-a35f-4160-8767-21b3d90a066b}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="person" id="{3040c6c9-def2-50fe-a9f2-e31f06a82445}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="11" labelwidth="115">
+                  <labels><label description="氏名と所属" languagecode="1041" /></labels>
+                  <rows>
+                    <row><cell id="{133d9967-d165-5a56-9be7-029bb7bb6af2}" locklevel="0" colspan="1" rowspan="1"><labels><label description="氏名" languagecode="1041" /></labels><control id="ya_fullname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_fullname" /></cell><cell id="{d5bb65d9-b5ff-5ae0-85f3-1f2aa18baad8}" locklevel="0" colspan="1" rowspan="1"><labels><label description="会社名" languagecode="1041" /></labels><control id="ya_companyname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_companyname" /></cell></row>
+                    <row><cell id="{66f15115-acab-5d32-9c41-96fe6f605897}" locklevel="0" colspan="1" rowspan="1"><labels><label description="姓" languagecode="1041" /></labels><control id="ya_lastname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_lastname" /></cell><cell id="{64a21350-575b-51d8-bfa1-84fd061ed55b}" locklevel="0" colspan="1" rowspan="1"><labels><label description="部署" languagecode="1041" /></labels><control id="ya_department" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_department" /></cell></row>
+                    <row><cell id="{de71b014-14ff-55bd-be2d-3d64a9c3e048}" locklevel="0" colspan="1" rowspan="1"><labels><label description="名" languagecode="1041" /></labels><control id="ya_firstname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_firstname" /></cell><cell id="{ccc4748d-e64a-5069-83b7-5edeaac1f128}" locklevel="0" colspan="1" rowspan="1"><labels><label description="役職" languagecode="1041" /></labels><control id="ya_jobtitle" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_jobtitle" /></cell></row>
+                  </rows>
+                </section>
+                <section name="contact" id="{1d281b52-381c-5c3e-b835-91211a5b69c4}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="11" labelwidth="115">
+                  <labels><label description="連絡先" languagecode="1041" /></labels>
+                  <rows>
+                    <row><cell id="{8a089844-9b8f-553f-a657-dfe9c7ee6e8e}" locklevel="0" colspan="1" rowspan="1"><labels><label description="電話番号" languagecode="1041" /></labels><control id="ya_businessphone" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_businessphone" /></cell><cell id="{075f496c-2908-5d92-8cce-0a731318c56f}" locklevel="0" colspan="1" rowspan="1"><labels><label description="メールアドレス" languagecode="1041" /></labels><control id="ya_email" classid="{ADA2203E-B4CD-49BE-9DDF-234642B43B52}" datafieldname="ya_email" /></cell></row>
+                    <row><cell id="{f715b176-3f6f-5ff7-ba17-4326a5b69f7b}" locklevel="0" colspan="1" rowspan="1"><labels><label description="携帯電話番号" languagecode="1041" /></labels><control id="ya_mobilephone" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_mobilephone" /></cell><cell id="{e6d9035e-9144-5b78-a91e-107e4792f048}" locklevel="0" colspan="1" rowspan="1"><labels><label description="Web サイト" languagecode="1041" /></labels><control id="ya_website" classid="{71716B6C-711E-476C-8AB8-5D11542BFB47}" datafieldname="ya_website" /></cell></row>
+                    <row><cell id="{0bd5c8c2-78c4-50fd-b6cc-cc3d33dba701}" locklevel="0" colspan="2" rowspan="1"><labels><label description="FAX 番号" languagecode="1041" /></labels><control id="ya_fax" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_fax" /></cell></row>
+                  </rows>
+                </section>
+                <section name="address" id="{6333b398-2dbc-5418-a2e8-3ad97058b16e}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="11" labelwidth="115">
+                  <labels><label description="住所" languagecode="1041" /></labels>
+                  <rows>
+                    <row><cell id="{f39cc8ab-6476-5e6f-bbbd-b5f5b7d153ba}" locklevel="0" colspan="2" rowspan="1"><labels><label description="住所" languagecode="1041" /></labels><control id="ya_fulladdress" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_fulladdress" /></cell></row>
+                    <row><cell id="{878c1642-30fb-5ace-97dc-932064a67bcf}" locklevel="0" colspan="1" rowspan="1"><labels><label description="郵便番号" languagecode="1041" /></labels><control id="ya_addresspostalcode" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addresspostalcode" /></cell><cell id="{85e9d4ee-7c3f-5e17-9265-b68930d25807}" locklevel="0" colspan="1" rowspan="1"><labels><label description="都道府県" languagecode="1041" /></labels><control id="ya_addressstate" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addressstate" /></cell></row>
+                    <row><cell id="{0f143cc7-a55b-5a00-918d-8127ab8a71c6}" locklevel="0" colspan="1" rowspan="1"><labels><label description="市区町村" languagecode="1041" /></labels><control id="ya_addresscity" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addresscity" /></cell><cell id="{d2ff10c3-7300-51aa-866c-f53bdbd0833b}" locklevel="0" colspan="1" rowspan="1"><labels><label description="番地" languagecode="1041" /></labels><control id="ya_addressstreet" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addressstreet" /></cell></row>
+                    <row><cell id="{05b834ae-9b29-5aee-86fb-17fd44b19971}" locklevel="0" colspan="1" rowspan="1"><labels><label description="国" languagecode="1041" /></labels><control id="ya_addresscountry" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addresscountry" /></cell><cell id="{35d000bc-2f6c-5fa5-b87d-5f5292146719}" locklevel="0" colspan="1" rowspan="1"><labels><label description="私書箱" languagecode="1041" /></labels><control id="ya_addresspostofficebox" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addresspostofficebox" /></cell></row>
+                  </rows>
+                </section>
+                <section name="memo" id="{298f88d2-729e-5034-8a70-47671b334631}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="11" labelwidth="115">
+                  <labels><label description="メモ" languagecode="1041" /></labels>
+                  <rows>
+                    <row><cell id="{68047147-ae0f-5db2-84ff-6350f95fa745}" locklevel="0" colspan="2" rowspan="1"><labels><label description="メモ" languagecode="1041" /></labels><control id="ya_memo" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_memo" /></cell></row>
+                  </rows>
+                </section>
+                <section name="images" id="{fba88fb8-ce7a-52f9-8e6d-c66cc261a61a}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="11" labelwidth="115">
+                  <labels><label description="画像" languagecode="1041" /></labels>
+                  <rows>
+                    <row><cell id="{3040dbeb-f25d-5505-9c7c-6e0a68128011}" locklevel="0" colspan="1" rowspan="1"><labels><label description="名刺の画像" languagecode="1041" /></labels><control id="ya_cleanedimage" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="ya_cleanedimage" /></cell><cell id="{747f285e-0973-55bf-b782-a5f978fd1d14}" locklevel="0" colspan="1" rowspan="1"><labels><label description="元の画像" languagecode="1041" /></labels><control id="ya_originalimage" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="ya_originalimage" /></cell></row>
+                  </rows>
+                </section>
+                <section name="owner" id="{4278b975-baef-5ba8-bcfd-86bac4e8e24b}" IsUserDefined="0" locklevel="0" showlabel="false" showbar="false" columns="1"><labels><label description="管理" languagecode="1041" /></labels><rows>
+                    <row>
+                      <cell id="{f7400555-d12e-4373-b8a4-5f767338f6b5}">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+</rows></section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <DisplayConditions Order="2" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>

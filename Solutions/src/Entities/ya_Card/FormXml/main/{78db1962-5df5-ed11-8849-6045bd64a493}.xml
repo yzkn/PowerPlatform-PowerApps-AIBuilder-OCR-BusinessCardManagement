@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{78db1962-5df5-ed11-8849-6045bd64a493}</formid>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{a0603b5d-a35f-4160-8767-21b3d90a066b}" IsUserDefined="1" labelid="{b69ec708-ca9c-492c-a818-b29a3bc93e8d}">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{c577bc06-fb65-466a-b000-6e86d7682955}" labelid="{2c22c9b2-4a3e-495d-bdc8-9dc776bc4f16}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell locklevel="0" id="{b1ee79dc-0298-4a30-98fe-37a3a5eebeb2}" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="名刺の読み取り" languagecode="1041" />
+                        </labels>
+                        <control id="ya_card" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="ya_card" uniqueid="{2fb1d68c-a2b3-41b7-817f-986bdee3cc4e}" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="person" id="{5898f6bf-f888-5c29-931c-2d7f10413f12}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="11" labelwidth="115">
+                  <labels><label description="氏名と所属" languagecode="1041" /></labels>
+                  <rows>
+                    <row><cell id="{e76220b7-6fee-5fb8-94e5-9981b43b9974}" locklevel="0" colspan="1" rowspan="1"><labels><label description="氏名" languagecode="1041" /></labels><control id="ya_fullname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_fullname" /></cell><cell id="{77d78f02-3183-586c-aa54-bb37e8dda2dc}" locklevel="0" colspan="1" rowspan="1"><labels><label description="会社名" languagecode="1041" /></labels><control id="ya_companyname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_companyname" /></cell></row>
+                    <row><cell id="{c8d3bf7c-c828-548a-83ca-439083b05853}" locklevel="0" colspan="1" rowspan="1"><labels><label description="姓" languagecode="1041" /></labels><control id="ya_lastname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_lastname" /></cell><cell id="{b52516e0-7365-5f58-bcac-8c337692ed9a}" locklevel="0" colspan="1" rowspan="1"><labels><label description="部署" languagecode="1041" /></labels><control id="ya_department" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_department" /></cell></row>
+                    <row><cell id="{1c6deb4d-b38d-5e4a-92a0-88d89e749de7}" locklevel="0" colspan="1" rowspan="1"><labels><label description="名" languagecode="1041" /></labels><control id="ya_firstname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_firstname" /></cell><cell id="{c74192e2-6fd8-5349-9759-22377d9c9f64}" locklevel="0" colspan="1" rowspan="1"><labels><label description="役職" languagecode="1041" /></labels><control id="ya_jobtitle" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_jobtitle" /></cell></row>
+                  </rows>
+                </section>
+                <section name="contact" id="{7b60b0de-8d0e-5b06-9c14-b09ad120b6a3}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="11" labelwidth="115">
+                  <labels><label description="連絡先" languagecode="1041" /></labels>
+                  <rows>
+                    <row><cell id="{b16bbd6c-cb89-5938-ba54-0bb1aa042e79}" locklevel="0" colspan="1" rowspan="1"><labels><label description="電話番号" languagecode="1041" /></labels><control id="ya_businessphone" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_businessphone" /></cell><cell id="{23408099-0f8d-510d-b738-b36da6e62689}" locklevel="0" colspan="1" rowspan="1"><labels><label description="メールアドレス" languagecode="1041" /></labels><control id="ya_email" classid="{ADA2203E-B4CD-49BE-9DDF-234642B43B52}" datafieldname="ya_email" /></cell></row>
+                    <row><cell id="{83832573-5765-5f6b-b033-5d28d991dc84}" locklevel="0" colspan="1" rowspan="1"><labels><label description="携帯電話番号" languagecode="1041" /></labels><control id="ya_mobilephone" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_mobilephone" /></cell><cell id="{37d515b5-742e-506c-a7bb-9dbf64722947}" locklevel="0" colspan="1" rowspan="1"><labels><label description="Web サイト" languagecode="1041" /></labels><control id="ya_website" classid="{71716B6C-711E-476C-8AB8-5D11542BFB47}" datafieldname="ya_website" /></cell></row>
+                    <row><cell id="{1e54bf45-a007-5c94-b96a-52d68cf171bd}" locklevel="0" colspan="2" rowspan="1"><labels><label description="FAX 番号" languagecode="1041" /></labels><control id="ya_fax" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_fax" /></cell></row>
+                  </rows>
+                </section>
+                <section name="address" id="{6830989d-3f8a-5405-9d2f-31a9473258c6}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="11" labelwidth="115">
+                  <labels><label description="住所" languagecode="1041" /></labels>
+                  <rows>
+                    <row><cell id="{fedb32d8-10be-53c9-ba9a-658a203c5230}" locklevel="0" colspan="2" rowspan="1"><labels><label description="住所" languagecode="1041" /></labels><control id="ya_fulladdress" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_fulladdress" /></cell></row>
+                    <row><cell id="{5428811b-3fcf-5144-bf0c-fd020d424b99}" locklevel="0" colspan="1" rowspan="1"><labels><label description="郵便番号" languagecode="1041" /></labels><control id="ya_addresspostalcode" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addresspostalcode" /></cell><cell id="{fad63fb2-55a0-572c-846e-3c14282f9e96}" locklevel="0" colspan="1" rowspan="1"><labels><label description="都道府県" languagecode="1041" /></labels><control id="ya_addressstate" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addressstate" /></cell></row>
+                    <row><cell id="{de8207c9-03c9-5864-8b9e-309adeae66db}" locklevel="0" colspan="1" rowspan="1"><labels><label description="市区町村" languagecode="1041" /></labels><control id="ya_addresscity" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addresscity" /></cell><cell id="{7796aec2-f66b-5dd6-a787-9fb065bf0261}" locklevel="0" colspan="1" rowspan="1"><labels><label description="番地" languagecode="1041" /></labels><control id="ya_addressstreet" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addressstreet" /></cell></row>
+                    <row><cell id="{fc1f9bad-427f-5851-ae48-85cf4232fed4}" locklevel="0" colspan="1" rowspan="1"><labels><label description="国" languagecode="1041" /></labels><control id="ya_addresscountry" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addresscountry" /></cell><cell id="{172dea4a-527a-5baa-8ad5-83f9eb33f59a}" locklevel="0" colspan="1" rowspan="1"><labels><label description="私書箱" languagecode="1041" /></labels><control id="ya_addresspostofficebox" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_addresspostofficebox" /></cell></row>
+                  </rows>
+                </section>
+                <section name="memo" id="{b43c99cc-ad6a-5b62-a369-f6b4c29b1a82}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="11" labelwidth="115">
+                  <labels><label description="メモ" languagecode="1041" /></labels>
+                  <rows>
+                    <row><cell id="{d7e82f87-3761-53bb-a767-82bd384a009b}" locklevel="0" colspan="2" rowspan="1"><labels><label description="メモ" languagecode="1041" /></labels><control id="ya_memo" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_memo" /></cell></row>
+                  </rows>
+                </section>
+                <section name="owner" id="{5370cab9-9504-51af-9abd-73056c39ad1a}" IsUserDefined="0" locklevel="0" showlabel="false" showbar="false" columns="1"><labels><label description="管理" languagecode="1041" /></labels><rows>
+                    <row>
+                      <cell id="{f7400555-d12e-4373-b8a4-5f767338f6b5}" labelid="{e4134ab8-aff4-4ad7-b066-59c6cd3e55a7}">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+</rows></section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{a6ea89c4-af13-462b-bb6c-617870d5d9f4}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{9610d37e-6414-4762-aa7e-876d158ad796}" showlabel="false" labelid="{14d3d78a-c8fb-48be-8476-5be829036272}">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{e252d4a5-12c9-43ca-b435-beb4a3c9c9c4}" showlabel="false" labelid="{f41a28c5-ff73-4350-b04e-28fff09c5e0f}">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{2f0c1e9a-bba9-4009-aacf-5fd91d705de2}" showlabel="false" labelid="{b221e8e2-b391-4740-a4f9-fa197ee90b5d}">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{cf21475a-12fa-40f5-8852-7f9091e9227c}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{0c29c132-458a-4590-b38f-f87d15456f52}" showlabel="false" labelid="{a6fccff7-2bb5-4993-968f-79f8df591325}">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{3beed0b7-720f-4811-8460-a21481061452}" showlabel="false" labelid="{87dce24c-eb7d-40ac-b96a-fd591a3fceac}">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{cc2d5d23-14e1-47d6-b16f-fcf3c42edd6b}" showlabel="false" labelid="{e8819c7d-b725-4c0f-b33e-d5c5ec1acfd2}">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="1" FallbackForm="true"><Everyone /></DisplayConditions>
+      <controlDescriptions>
+        <controlDescription forControl="{2fb1d68c-a2b3-41b7-817f-986bdee3cc4e}">
+          <customControl id="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}">
+            <parameters>
+              <datafieldname>ya_card</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="Intelligence.BusinessCardReaderControl.BusinessCardReader">
+            <parameters>
+              <value type="Multiple">ya_card</value>
+              <FullName type="SingleLine.Text">ya_fullname</FullName>
+              <FirstName type="SingleLine.Text">ya_firstname</FirstName>
+              <LastName type="SingleLine.Text">ya_lastname</LastName>
+              <JobTitle type="SingleLine.Text">ya_jobtitle</JobTitle>
+              <Email type="SingleLine.Email">ya_email</Email>
+              <CompanyName type="SingleLine.Text">ya_companyname</CompanyName>
+              <Website type="SingleLine.URL">ya_website</Website>
+              <BusinessPhone type="SingleLine.Phone">ya_businessphone</BusinessPhone>
+              <MobilePhone type="SingleLine.Phone">ya_mobilephone</MobilePhone>
+              <Fax type="SingleLine.Phone">ya_fax</Fax>
+              <Department type="SingleLine.Text">ya_department</Department>
+              <FullAddress type="Multiple">ya_fulladdress</FullAddress>
+              <AddressStreet type="SingleLine.Text">ya_addressstreet</AddressStreet>
+              <AddressCity type="SingleLine.Text">ya_addresscity</AddressCity>
+              <AddressPostalCode type="SingleLine.Text">ya_addresspostalcode</AddressPostalCode>
+              <AddressCountryRegion type="SingleLine.Text">ya_addresscountry</AddressCountryRegion>
+              <AddressState type="SingleLine.Text">ya_addressstate</AddressState>
+              <AddressPostOfficeBox type="SingleLine.Text">ya_addresspostofficebox</AddressPostOfficeBox>
+              <CleanedImage type="Multiple">ya_cleanedimagetext</CleanedImage>
+              <DefaultImage type="Multiple">ya_cleanedimagetext</DefaultImage>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="Intelligence.BusinessCardReaderControl.BusinessCardReader">
+            <parameters>
+              <value type="Multiple">ya_card</value>
+              <FullName type="SingleLine.Text">ya_fullname</FullName>
+              <FirstName type="SingleLine.Text">ya_firstname</FirstName>
+              <LastName type="SingleLine.Text">ya_lastname</LastName>
+              <JobTitle type="SingleLine.Text">ya_jobtitle</JobTitle>
+              <Email type="SingleLine.Email">ya_email</Email>
+              <CompanyName type="SingleLine.Text">ya_companyname</CompanyName>
+              <Website type="SingleLine.URL">ya_website</Website>
+              <BusinessPhone type="SingleLine.Phone">ya_businessphone</BusinessPhone>
+              <MobilePhone type="SingleLine.Phone">ya_mobilephone</MobilePhone>
+              <Fax type="SingleLine.Phone">ya_fax</Fax>
+              <Department type="SingleLine.Text">ya_department</Department>
+              <FullAddress type="Multiple">ya_fulladdress</FullAddress>
+              <AddressStreet type="SingleLine.Text">ya_addressstreet</AddressStreet>
+              <AddressCity type="SingleLine.Text">ya_addresscity</AddressCity>
+              <AddressPostalCode type="SingleLine.Text">ya_addresspostalcode</AddressPostalCode>
+              <AddressCountryRegion type="SingleLine.Text">ya_addresscountry</AddressCountryRegion>
+              <AddressState type="SingleLine.Text">ya_addressstate</AddressState>
+              <AddressPostOfficeBox type="SingleLine.Text">ya_addresspostofficebox</AddressPostOfficeBox>
+              <CleanedImage type="Multiple">ya_cleanedimagetext</CleanedImage>
+              <DefaultImage type="Multiple">ya_cleanedimagetext</DefaultImage>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="Intelligence.BusinessCardReaderControl.BusinessCardReader">
+            <parameters>
+              <value type="Multiple">ya_card</value>
+              <FullName type="SingleLine.Text">ya_fullname</FullName>
+              <FirstName type="SingleLine.Text">ya_firstname</FirstName>
+              <LastName type="SingleLine.Text">ya_lastname</LastName>
+              <JobTitle type="SingleLine.Text">ya_jobtitle</JobTitle>
+              <Email type="SingleLine.Email">ya_email</Email>
+              <CompanyName type="SingleLine.Text">ya_companyname</CompanyName>
+              <Website type="SingleLine.URL">ya_website</Website>
+              <BusinessPhone type="SingleLine.Phone">ya_businessphone</BusinessPhone>
+              <MobilePhone type="SingleLine.Phone">ya_mobilephone</MobilePhone>
+              <Fax type="SingleLine.Phone">ya_fax</Fax>
+              <Department type="SingleLine.Text">ya_department</Department>
+              <FullAddress type="Multiple">ya_fulladdress</FullAddress>
+              <AddressStreet type="SingleLine.Text">ya_addressstreet</AddressStreet>
+              <AddressCity type="SingleLine.Text">ya_addresscity</AddressCity>
+              <AddressPostalCode type="SingleLine.Text">ya_addresspostalcode</AddressPostalCode>
+              <AddressCountryRegion type="SingleLine.Text">ya_addresscountry</AddressCountryRegion>
+              <AddressState type="SingleLine.Text">ya_addressstate</AddressState>
+              <AddressPostOfficeBox type="SingleLine.Text">ya_addresspostofficebox</AddressPostOfficeBox>
+              <CleanedImage type="Multiple">ya_cleanedimagetext</CleanedImage>
+              <DefaultImage type="Multiple">ya_cleanedimagetext</DefaultImage>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="OCRフォーム" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>
